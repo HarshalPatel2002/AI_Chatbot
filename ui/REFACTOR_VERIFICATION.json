@@ -1,0 +1,227 @@
+[
+  {
+    "name": "generate_thread_id",
+    "module": "state/chat_state.py",
+    "ast_identical": true
+  },
+  {
+    "name": "activate_thread",
+    "module": "state/chat_state.py",
+    "ast_identical": true
+  },
+  {
+    "name": "reset_chat",
+    "module": "state/chat_state.py",
+    "ast_identical": true
+  },
+  {
+    "name": "init_state",
+    "module": "state/chat_state.py",
+    "ast_identical": true
+  },
+  {
+    "name": "format_size",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "file_ext",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "to_data_uri",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "decode_data_uri",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "extract_pdf",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "extract_docx",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "extract_text",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "parse_submission",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "clean_title",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "normalize_generated_file",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "extract_generated_files",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "is_router_token",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "content_to_text",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "extract_image_src",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "stage_html",
+    "module": "utils/helpers.py",
+    "ast_identical": true
+  },
+  {
+    "name": "process_uploads",
+    "module": "services/file_service.py",
+    "ast_identical": true
+  },
+  {
+    "name": "build_message_parts",
+    "module": "services/file_service.py",
+    "ast_identical": true
+  },
+  {
+    "name": "stream_reply",
+    "module": "services/chat_service.py",
+    "ast_identical": true
+  },
+  {
+    "name": "queue_message",
+    "module": "services/message_service.py",
+    "ast_identical": true
+  },
+  {
+    "name": "download_button",
+    "module": "components/chat_display.py",
+    "ast_identical": true
+  },
+  {
+    "name": "render_user_message",
+    "module": "components/chat_display.py",
+    "ast_identical": true
+  },
+  {
+    "name": "render_assistant_message",
+    "module": "components/chat_display.py",
+    "ast_identical": true
+  },
+  {
+    "name": "render_welcome",
+    "module": "components/chat_display.py",
+    "ast_identical": true
+  },
+  {
+    "name": "login_dialog",
+    "module": "components/login.py",
+    "ast_identical": true
+  },
+  {
+    "name": "render_sidebar",
+    "module": "components/sidebar.py",
+    "ast_identical": true
+  },
+  {
+    "name": "declare_voice_component",
+    "module": "components/voice_input.py",
+    "ast_identical": true
+  },
+  {
+    "name": "inject_custom_css",
+    "module": "styles/custom_css.py",
+    "ast_identical": true
+  },
+  {
+    "name": "DOC_EXTS",
+    "module": "config/constants.py",
+    "ast_identical": true
+  },
+  {
+    "name": "IMAGE_EXTS",
+    "module": "config/constants.py",
+    "ast_identical": true
+  },
+  {
+    "name": "ACCEPTED_FILE_TYPES",
+    "module": "config/constants.py",
+    "ast_identical": true
+  },
+  {
+    "name": "DEFAULT_FILE_PROMPT",
+    "module": "config/constants.py",
+    "ast_identical": true
+  },
+  {
+    "name": "ROUTER_NODE_NAMES",
+    "module": "config/constants.py",
+    "ast_identical": true
+  },
+  {
+    "name": "ROUTE_TOKENS",
+    "module": "config/constants.py",
+    "ast_identical": true
+  },
+  {
+    "name": "MAX_CHARS_PER_FILE",
+    "module": "config/constants.py",
+    "ast_identical": true
+  },
+  {
+    "name": "MAX_TOTAL_DOC_CHARS",
+    "module": "config/constants.py",
+    "ast_identical": true
+  },
+  {
+    "name": "FILE_ICONS",
+    "module": "config/constants.py",
+    "ast_identical": true
+  },
+  {
+    "name": "STAGES",
+    "module": "config/constants.py",
+    "ast_identical": true
+  },
+  {
+    "name": "AI_TAG_HTML",
+    "module": "config/constants.py",
+    "ast_identical": true
+  },
+  {
+    "name": "DOWNLOAD_IGNORE_SUPPORTED",
+    "module": "config/constants.py",
+    "ast_identical": true
+  },
+  {
+    "name": "VOICE_MIC_HTML",
+    "module": "components/voice_input.py",
+    "ast_identical": true
+  },
+  {
+    "name": "main_execution_flow",
+    "module": "app.py",
+    "ast_identical": true
+  }
+]
