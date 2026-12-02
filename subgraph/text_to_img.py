@@ -4,30 +4,6 @@ from langgraph.graph import START, END, StateGraph
 import streamlit as st
 import uuid
 from state import State
-
-
-# client = InferenceClient(
-#     api_key=st.secrets["HF_TOKEN"]
-# )
-
-
-# def generate_img(state: State):
-
-#     prompt = state["messages"][-1].content
-
-#     image = client.text_to_image(
-#         prompt=prompt,
-#         model="black-forest-labs/FLUX.1-schnell"
-#     )
-   
-#     path = f"output_{uuid.uuid4().hex}.png"
-
-#     image.save(path)
-
-#     return {
-#         "img": path
-#     }
-
 import uuid
 from models import img_model
 
