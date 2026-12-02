@@ -6,9 +6,9 @@ import uuid
 from state import State
 
 
-client = InferenceClient(
-    api_key=st.secrets["HF_TOKEN"]
-)
+# client = InferenceClient(
+#     api_key=st.secrets["HF_TOKEN"]
+# )
 
 
 # def generate_img(state: State):
