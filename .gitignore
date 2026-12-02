@@ -18,3 +18,5 @@ __pycache__/
 .vscode/
 .idea/
 chat_storage/*.pkl
+# Local chat history
+chat_storage/*.pkl
